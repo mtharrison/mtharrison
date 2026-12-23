@@ -1,6 +1,6 @@
 # Matt Harrison
 
-AI Solutions Architect & systems engineer in Manchester, UK — currently at NearForm × McKinsey, with an MS in Computer Science (ML) from Georgia Tech. I build fast developer tools, hardware-adjacent software in Rust and TypeScript, and practical AI systems.
+Software, ML & systems engineer in Manchester, UK — currently at NearForm × McKinsey, with an MS in Computer Science (ML) from Georgia Tech. I build fast developer tools, hardware-adjacent software in Rust and TypeScript, and practical AI systems.
 
 [matt-harrison.com](https://matt-harrison.com) · [LinkedIn](https://www.linkedin.com/in/mtharrison/) · [Stack Overflow](https://stackoverflow.com/users/1402929/matt-harrison) · [edgewiselogic.dev](https://edgewiselogic.dev/)
 
